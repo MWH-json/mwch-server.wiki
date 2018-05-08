@@ -1,1 +1,1 @@
-xd
+Discord Server: [discord.gg/n7b3tcQ](http://discord.gg/n7b3tcQ)
