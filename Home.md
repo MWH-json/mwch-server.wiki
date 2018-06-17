@@ -3,6 +3,4 @@ mwch-server is the source of the Plugin Pack used in the MWCH server, forked fro
 
 ## Index
 
-[About](https://github.com/MWH-json/mwch-server/wiki/About)
-
 [Installing](https://github.com/MWH-json/mwch-server/wiki/Installing)
